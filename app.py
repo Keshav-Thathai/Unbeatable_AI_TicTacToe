@@ -4,7 +4,12 @@ import math
 
 root = tk.Tk()
 root.title("Unbeatable AI Tic-Tac-Toe by Keshav Thathai")
-root.resizable(False, False)
+root.state("zoomed")
+root.configure(bg="#0b0d1a")
+
+frame = tk.Frame(root, bg="#0b0d1a")
+frame.pack(expand=True)
+
 
 board = [" " for _ in range(9)]
 buttons = []
