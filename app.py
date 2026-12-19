@@ -73,10 +73,11 @@ def reset_game():
         btn.config(text=" ", state="normal")
 
 for i in range(9):
-    btn = tk.Button(root, text=" ", font=("Arial", 28, "bold"), width=5, height=2,
+    btn = tk.Button(frame, text=" ", font=("Arial", 36, "bold"), width=5, height=2,
                     bg="#16182c", activebackground="#232645",
                     command=lambda idx=i: on_click(idx))
-    btn.grid(row=i // 3, column=i % 3, padx=3, pady=3)
+    btn.grid(row=i // 3, column=i % 3, padx=6, pady=6)
     buttons.append(btn)
+
 
 root.mainloop()
